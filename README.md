@@ -1,27 +1,45 @@
-# Mentocape
+# 🎓 MentoCape
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.0.3.
+> **Archived B.Sc. Thesis Project (2022):** A university peer-mentorship web platform built with **Angular 13** and **Firebase** to help senior students mentor newcomers. Preserved as an academic archive.
 
-## Development server
+<p>
+  <img src="https://img.shields.io/badge/Angular-13-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular 13" />
+  <img src="https://img.shields.io/badge/TypeScript-66%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Firebase-Firestore_%26_Storage-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Status-Archived_(2022)-64748b?style=flat-square" alt="Archived" />
+</p>
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## Overview
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+MentoCape was developed as a Bachelor's thesis prototype to streamline student-to-student mentorship inside a university environment — connecting students looking for guidance with peer mentors through a dedicated directory and matching workflow.
 
-## Build
+## Implemented Features
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- **Mentor Onboarding Flow:** Application and role transition flow for students registering as mentors.
+- **Students & Mentors Directory:** Searchable/structured views displaying registered students and active mentors.
+- **Drag-and-Drop Assignment Tables:** Interactive multi-table layout supporting drag-and-drop management between groups.
+- **User Profiles & Theming:** Personal profile management with light/dark theme switching.
+- **Firebase Integration & CI:** Configured Cloud Firestore indexes and security rules (`firestore.rules`, `storage.rules`), Firebase Hosting setup, and GitHub Actions deployment workflows.
 
-## Running unit tests
+## Tech Stack
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- **Frontend:** Angular 13, TypeScript, SCSS
+- **Backend / BaaS:** Firebase (Cloud Firestore, Storage, Hosting)
+- **Tooling:** GitHub Actions (`.github/workflows`), Karma / Jasmine
 
-## Running end-to-end tests
+## Running Locally
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+> **Note:** Built on Angular 13 / Node 16-era tooling (2022). Running locally requires a legacy Node.js LTS runtime and your own Firebase project configuration.
 
-## Further help
+```bash
+git clone [https://github.com/volosmith/mentorcape.git](https://github.com/volosmith/mentorcape.git)
+cd mentorcape
+npm install
+npx ng serve
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+---
+
+<sub>Built as a B.Sc. Computer Science thesis project (2022) by <a href="https://github.com/volosmith">Ivan Volos</a>.</sub>
